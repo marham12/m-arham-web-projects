@@ -44,17 +44,7 @@ _Add project screenshots here if available._
 
 ## 🌐 Live Demos
 
-Some projects include live demos – click on the links in the project folders!
-
----
-
-## 📬 Contact Me
-
-Want to collaborate or hire me for a project?
-
-- 📧 Email: your-email@example.com
-- 🌐 Portfolio: [Coming Soon]
-- 🔗 GitHub: [github.com/your-username](https://github.com/your-username)
+Some projects include live demos – click on the links in the project folde
 
 ---
 
